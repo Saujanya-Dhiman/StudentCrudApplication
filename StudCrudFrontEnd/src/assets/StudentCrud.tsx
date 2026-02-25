@@ -1,3 +1,4 @@
+// Student Crud --------
 import { useEffect, useState } from "react";
 import axios from "axios";
 
@@ -141,7 +142,7 @@ function StudentCrud() {
             <hr />
 
 
-            <h3>Students List</h3>
+            <h3>Students Details</h3>
 
             <table border="1" cellPadding="10">
                 <thead>
