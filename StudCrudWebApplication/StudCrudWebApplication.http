@@ -1,0 +1,6 @@
+@StudCrudWebApplication_HostAddress = http://localhost:5002
+
+GET {{StudCrudWebApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

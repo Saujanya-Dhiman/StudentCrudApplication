@@ -1,0 +1,49 @@
+2026-02-23 18:37:39.207 +05:30 [INF] Now listening on: https://localhost:7243
+2026-02-23 18:37:39.251 +05:30 [INF] Now listening on: http://localhost:5002
+2026-02-23 18:37:40.444 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger - null null
+2026-02-23 18:37:40.590 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-23 18:37:40.598 +05:30 [INF] Hosting environment: Development
+2026-02-23 18:37:40.606 +05:30 [INF] Content root path: C:\S-Personal\ReactCore\StudCrudWebApplication\StudCrudWebApplication
+2026-02-23 18:37:40.970 +05:30 [INF] HTTP GET /swagger responded 301 in 12.4251 ms
+2026-02-23 18:37:40.994 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger - 301 0 null 600.4171ms
+2026-02-23 18:37:41.003 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/index.html - null null
+2026-02-23 18:37:41.233 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/swagger-ui.css - null null
+2026-02-23 18:37:41.234 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/swagger-ui-standalone-preset.js - null null
+2026-02-23 18:37:41.234 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/swagger-ui-bundle.js - null null
+2026-02-23 18:37:41.235 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 208.9397 ms
+2026-02-23 18:37:41.295 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/index.html - 200 null text/html;charset=utf-8 291.867ms
+2026-02-23 18:37:41.360 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-02-23 18:37:41.361 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-02-23 18:37:41.369 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 111.4204 ms
+2026-02-23 18:37:41.370 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 122.3664 ms
+2026-02-23 18:37:41.377 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 143.3019ms
+2026-02-23 18:37:41.380 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/swagger-ui.css - 200 152034 text/css 146.7758ms
+2026-02-23 18:37:41.436 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-02-23 18:37:41.440 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 174.4435 ms
+2026-02-23 18:37:41.445 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 211.726ms
+2026-02-23 18:37:41.705 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-23 18:37:41.705 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/_vs/browserLink - null null
+2026-02-23 18:37:41.728 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/_framework/aspnetcore-browser-refresh.js - 200 16529 application/javascript; charset=utf-8 23.7324ms
+2026-02-23 18:37:41.823 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/_vs/browserLink - 200 null text/javascript; charset=UTF-8 118.9797ms
+2026-02-23 18:37:42.304 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/v1/swagger.json - null null
+2026-02-23 18:37:42.322 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/swagger/favicon-32x32.png - null null
+2026-02-23 18:37:42.327 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-02-23 18:37:42.331 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 4.4499 ms
+2026-02-23 18:37:42.336 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 25.6208 ms
+2026-02-23 18:37:42.338 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/favicon-32x32.png - 200 628 image/png 16.7783ms
+2026-02-23 18:37:42.342 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.6252ms
+2026-02-23 18:38:20.430 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7243/api/Students/GetAll - null null
+2026-02-23 18:38:20.487 +05:30 [INF] Executing endpoint 'StudCrudWebApplication.Controllers.StudentController.GetAll (StudCrudWebApplication)'
+2026-02-23 18:38:20.542 +05:30 [INF] Route matched with {action = "GetAll", controller = "Student"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller StudCrudWebApplication.Controllers.StudentController (StudCrudWebApplication).
+2026-02-23 18:38:21.146 +05:30 [INF] GetAll API called
+2026-02-23 18:38:21.153 +05:30 [INF] Fetching all students from database
+2026-02-23 18:38:27.161 +05:30 [INF] Executed DbCommand (65ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[StudentId], [s].[StudentAge], [s].[StudentCourse], [s].[StudentName]
+FROM [Students] AS [s]
+2026-02-23 18:38:33.462 +05:30 [INF] Fetched 1 students successfully
+2026-02-23 18:38:41.158 +05:30 [INF] Successfully fetched 1 students
+2026-02-23 18:38:43.928 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[StudCrudWebApplication.Dto.StudentResponseDto, StudCrudWebApplication, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-02-23 18:38:45.860 +05:30 [INF] Executed action StudCrudWebApplication.Controllers.StudentController.GetAll (StudCrudWebApplication) in 25303.0609ms
+2026-02-23 18:38:45.866 +05:30 [INF] Executed endpoint 'StudCrudWebApplication.Controllers.StudentController.GetAll (StudCrudWebApplication)'
+2026-02-23 18:38:45.870 +05:30 [INF] HTTP GET /api/Students/GetAll responded 200 in 25391.4049 ms
+2026-02-23 18:38:45.896 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7243/api/Students/GetAll - 200 null application/json; charset=utf-8 25466.6176ms

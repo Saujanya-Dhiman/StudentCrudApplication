@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\service\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\service\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\model\\studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\model\\studentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\dto\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\dto\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\dto\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\dto\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\dto\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\dto\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|c:\\s-personal\\reactcore\\studcrudwebapplication\\studcrudwebapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AEE4E7E3-09CD-44C0-BD39-90271572A22A}|StudCrudWebApplication\\StudCrudWebApplication.csproj|solutionrelative:studcrudwebapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:47:59.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentManager.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Service\\StudentManager.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Service\\StudentManager.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Service\\StudentManager.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Service\\StudentManager.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowJ0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:17:07.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Program.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Program.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Program.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:59:04.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentResponseDto.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\StudentResponseDto.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Dto\\StudentResponseDto.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\StudentResponseDto.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Dto\\StudentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:14:08.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateStudentDto.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\UpdateStudentDto.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Dto\\UpdateStudentDto.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\UpdateStudentDto.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Dto\\UpdateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:13:23.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Model\\Student.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Model\\Student.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:38:57.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateStudentDto.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\CreateStudentDto.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Dto\\CreateStudentDto.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Dto\\CreateStudentDto.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Dto\\CreateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:10:43.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentContext.cs",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Model\\StudentContext.cs",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\Model\\StudentContext.cs",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\Model\\StudentContext.cs",
+              "RelativeToolTip": "StudCrudWebApplication\\Model\\StudentContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:45:12.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "StudCrudWebApplication\\appsettings.json",
+              "ToolTip": "C:\\S-Personal\\ReactCore\\StudCrudWebApplication\\StudCrudWebApplication\\appsettings.json",
+              "RelativeToolTip": "StudCrudWebApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T09:57:48.519Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
